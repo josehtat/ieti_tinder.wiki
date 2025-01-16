@@ -5,6 +5,7 @@ Bienvenidos a la página wiki del proyecto de Tinder, Affinity. Aqui tendras tod
 ***
 ## COLORES
 ![colores](https://github.com/user-attachments/assets/aad31f09-8435-4274-8973-7da5bb429f68)
+
 La paleta de colores de la aplicación está cuidadosamente diseñada para proporcionar una experiencia visual atractiva y coherente. A continuación, se detalla cómo se emplean los diferentes colores en el diseño:
 
 ### Violeta intenso (#7B1FA2) y Amarillo vibrante (#FFC300)
