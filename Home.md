@@ -32,3 +32,10 @@ El negro intenso se utiliza para las letras y el texto de la aplicación. Su alt
 
 ## Tipografía
 Para la tipografía solo hemos utilizado una que es la **Arial** porque es fácil de leer en pantallas digitales y ampliamente compatible en todos los dispositivos. Su diseño limpio y neutral asegura una experiencia visual clara y consistente sin distraer del contenido principal.
+
+# Detalles del Algoritmo
+
+Aquí se detalla como funciona el algoritmo para que salgan usuarios
+
+1. Comprueba que los usuarios sean los adecuados según los gustos sexuales
+2. Con los usuarios recogidos según gustos, se ordenan del más cercano al usuario al más lejano
