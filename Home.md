@@ -1,8 +1,6 @@
 Bienvenidos a la página wiki del proyecto de Tinder, Affinity. Aqui tendras todo lo que tengas que saber sobre nuestra aplicacion.
 
 # Look & Feel
-
-***
 ## COLORES
 ![colores](https://github.com/user-attachments/assets/aad31f09-8435-4274-8973-7da5bb429f68)
 
