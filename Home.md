@@ -1,1 +1,1 @@
-Welcome to the ieti_tinder wiki!
+Bienvenidos a la página wiki del proyecto de Tinder, Affinity
