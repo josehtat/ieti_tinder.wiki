@@ -43,7 +43,3 @@ Aquí se detalla como funciona el algoritmo para que salgan usuarios
     1. Por cada like/dislike, la persona que haya hecho la reacción, recibirá un punto.
     2. Por cada like recibido, la persona a la que le hayan hecho like, se le sumará un punto.
     3. Cada vez que inicie sesión, se le sumara un punto a la persona que haga ese inicio.
-
-3. 1. Por cada like/dislike, la persona que haya hecho la reacción, recibirá un punto.
-3. 2. Por cada like recibido, la persona a la que le hayan hecho like, se le sumará un punto.
-3. 3. Cada vez que inicie sesión, se le sumara un punto a la persona que haga ese inicio.
