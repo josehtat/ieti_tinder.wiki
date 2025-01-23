@@ -43,3 +43,4 @@ Aquí se detalla como funciona el algoritmo para que salgan usuarios
     1. Por cada like/dislike, la persona que haya hecho la reacción, recibirá **1 punto**.
     2. Por cada like recibido, la persona a la que le hayan hecho like, se le sumarán **2 puntos**.
     3. Cada vez que inicie sesión, se le sumara **1 punto** a la persona que haga ese inicio.
+4. También hay un filtro que limite la distancia y el rango de edad que busca. Por defecto es una distancia máxima de 50km y persona de entre 18 y 38.
